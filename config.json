@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippinguetch",
+        "uuid": 9032148,
+        "checksum": "bv6t0h"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
